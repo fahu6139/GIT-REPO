@@ -1,0 +1,27 @@
+nav>ul>li {
+  display: inline;
+  margin-right: 10px;
+
+}
+
+nav li>a {
+  text-decoration: none;
+  color: rgb(22, 19, 25);
+  background-color: rgb(218, 175, 184);
+}
+
+footer {
+  text-align: center;
+  margin-top: 10px;
+}
+
+h1 {
+  color: rgb(116, 87, 116);
+  background-color: darkgrey;
+  background-position: 20%;
+  background-size: 10px;
+  border: 3px solid;
+  border-radius: 10px;
+  box-sizing: content-box;
+  box-shadow: 4px 5px 3px 2px;
+}
